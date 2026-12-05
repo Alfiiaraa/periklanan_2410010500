@@ -54,18 +54,6 @@ data_pengguna ──< data_barang ──< data_pesanan ──< data_pembayaran �
    (id_1)         (id_barang)     (nomor_pesanan)    (nomor_pesanan)
 ```
 
----
-
-## Teknologi yang Digunakan
-
-* **Bahasa:** Java (JDK 8 atau lebih baru)
-* **GUI:** Java Swing (JFrame, dirancang dengan GUI Builder NetBeans)
-* **Basis Data:** MySQL 5.7 (dikelola melalui phpMyAdmin)
-* **Konektivitas:** JDBC (`mysql-connector-java`)
-* **IDE & Build Tool:** Apache NetBeans dengan Apache Ant
-
----
-
 ## Susunan Berkas Proyek
 
 ```text
@@ -88,21 +76,3 @@ Periklanan/
 ├── manifest.mf                             # Berkas manifest aplikasi Java
 └── periklanan_2410010500.sql               # Skema & data awal basis data MySQL
 ```
-
----
-
-## Cara Menjalankan Aplikasi
-
-1. **Siapkan basis data.** Jalankan MySQL (misalnya lewat XAMPP), buka phpMyAdmin, lalu buat database baru bernama `periklanan_2410010500`.
-2. **Impor skema.** Pilih database tersebut, lalu impor berkas `periklanan_2410010500.sql`.
-3. **Buka proyek** di Apache NetBeans (`File > Open Project`, pilih folder `Periklanan`).
-4. **Tambahkan library JDBC.** Pastikan `mysql-connector-java` terdaftar di *Libraries* proyek (klik kanan proyek > *Properties* > *Libraries* > *Add JAR/Folder*).
-5. **Sesuaikan koneksi** pada `CRUD.java` bila konfigurasi MySQL berbeda:
-
-   ```java
-   private String username = "root";
-   private String password = "";
-   private String urlDatabase = "jdbc:mysql://localhost:3306/periklanan_2410010500";
-   ```
-
-6. **Jalankan** kelas `Periklanan_2410010500.java` (klik kanan > *Run File*, atau tekan `F6`). Jendela `FrameUtama` akan tampil sebagai pintu masuk ke seluruh modul.
