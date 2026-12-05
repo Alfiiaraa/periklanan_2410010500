@@ -8,7 +8,7 @@ Proyek ini disusun untuk memenuhi tugas mata kuliah **Pemrograman Berorientasi O
 
 ## Data Diri
 
-* **Nama Lengkap:** *(isi nama lengkap kamu)*
+* **Nama Lengkap:** Sitti Nurhadisma Alfianti Saputra
 * **NPM:** `2410010500`
 * **Mata Kuliah:** Pemrograman Berorientasi Objek 2
 
